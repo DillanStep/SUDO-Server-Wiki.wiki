@@ -1,8 +1,4 @@
-# Server Connection Information
-
-Connect to any of our DayZ servers using the information below.
-
-## EU Servers
+# EU Servers
 
 ### EU1 - Chernarus
 - **IP Address:** `147.135.223.74:2302`

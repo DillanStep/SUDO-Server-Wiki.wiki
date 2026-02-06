@@ -54,4 +54,3 @@ These mods are currently being tested before deployment to production servers.
 |-------------------------------------------------------|---------------|---------------------------------------------------------------------------|
 | LMs Helicopter Flight Systems                         | 3624740747    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3624740747) |
 | LM Planes                                             | 3639695989    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3639695989) |
-| MWGSM_Trader                                          | 3636799682    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3636799682) |

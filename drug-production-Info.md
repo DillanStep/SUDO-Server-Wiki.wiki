@@ -1,1 +1,3 @@
 [The drug wiki for iM7 Drug Production ](https://equinox-wind-322.notion.site/iM7s_Drug-Running-Mod-16670298035b804d95c9cf9b8868a99b)
+
+![alt](https://img.notionusercontent.com/s3/prod-files-secure%2Fe159c0f3-ce50-4ce9-a167-216f66aad44b%2F9fce5a2b-e904-44dd-a5ac-33c784b7442b%2F1000000070.png/freeze?exp=1770430748&sig=3kIF118TUvfbi78-Xx3brdzOq8PiAsjUDu6bIexySn8&id=16670298-035b-804d-95c9-cf9b8868a99b&table=block)

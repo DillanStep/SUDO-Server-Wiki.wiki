@@ -7,7 +7,6 @@
 | Nature Overhaul                  | 2106663048    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2106663048) |
 | BetterSky                        | 3341023291    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3341023291) |
 | Summer Chernarus                 | 1644467354    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1644467354) |
-| Sudo SIBNIC                      | 3631590379    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3631590379) |
 
 ## Sakhal
 
@@ -23,7 +22,8 @@
 | Hashima Islands                  | 2781560371    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2781560371) |
 | Hashima Islands Assets           | 3001202420    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3001202420) |
 | Spawner Babaku                   | 2482312670    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2482312670) |
-| Sudo SIBNIC                      | 3631590379    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3631590379) |
+
+In-Progress
 | Horse                            | 3295021220    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3295021220) |
 | Survivor Animations              | 2918418331    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2918418331) |
 

@@ -3,11 +3,11 @@
 
 | Server Name   | IP Address      | Game Port | Query Port | BattleMetrics |
 |---------------|-----------------|-----------|------------|---------------|
-| EU1 - Chernarus     | 147.135.223.74  | 2302      | 27016      | [Link](https://www.battlemetrics.com/servers/dayz/32384519) |
-| EU2 - Sakhal        | 147.135.223.74  | 2306      | 27017      | [Link](https://www.battlemetrics.com/servers/dayz/34959494) |
-| EU3 - Hashima       | 147.135.223.74  | 2310      | 27018      | [Link](https://www.battlemetrics.com/servers/dayz/32492995) |
-| EU4 - Namalsk       | 147.135.223.74  | 2314      | 27019      | [Link](https://www.battlemetrics.com/servers/dayz/32478407) |
-| EU5 - Deerisle      | 147.135.223.74  | 2318      | 27020      | [Link](https://www.battlemetrics.com/servers/dayz/32741987) |
+| EU 1 - Chernarus     | 147.135.223.74  | 2302      | 27016      | [Link](https://www.battlemetrics.com/servers/dayz/32384519) |
+| EU 2 - Sakhal        | 147.135.223.74  | 2306      | 27017      | [Link](https://www.battlemetrics.com/servers/dayz/34959494) |
+| EU 3 - Hashima       | 147.135.223.74  | 2310      | 27018      | [Link](https://www.battlemetrics.com/servers/dayz/32492995) |
+| EU 4 - Namalsk       | 147.135.223.74  | 2314      | 27019      | [Link](https://www.battlemetrics.com/servers/dayz/32478407) |
+| EU 5 - Deerisle      | 147.135.223.74  | 2318      | 27020      | [Link](https://www.battlemetrics.com/servers/dayz/32741987) |
 
 ---
 

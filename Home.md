@@ -24,15 +24,6 @@ We run the following maps:
 - **Deerisle** - Detailed island map
 - **Livonia/Enoch** - Official DayZ expansion map
 
-## Mod Collections
-
-Our mods are organized into themed packs:
-1. **Pack 1** - Base gameplay mods
-2. **Pack 2** - Premium/paid mods (Hunter Mods, LBMaster)
-3. **Pack 3** - Radio and cassette systems
-4. **Pack 4** - Clothing and customization
-5. **Pack 5** - Vehicle packs
-
 ## Contributing
 
 If you find outdated information or want to add documentation, please submit changes through the repository.

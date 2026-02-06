@@ -13,7 +13,6 @@
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|
 | Sakhal BetterSky                 | 3364216187    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3364216187) |
-| Sudo SIBNIC                      | 3631590379    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3631590379) |
 
 ## Hashima Islands
 
@@ -37,17 +36,8 @@ In-Progress
 | Namalsk_Submarine_Journey        | 2531955350    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2531955350) |
 | Namalsk BetterSky                | 3375665479    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3375665479) |
 | MBM_Polaris500XC                 | 3392453426    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3392453426) |
-| Sudo SIBNIC                      | 3631590379    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3631590379) |
 
 ## Deerisle
-
-| Mod Name                         | Workshop ID   | Link                                                                 |
-|----------------------------------|---------------|----------------------------------------------------------------------|
-| Deerisle                         | 1602372402    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1602372402) |
-| BetterSky                        | 3341023291    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3341023291) |
-| Sudo SIBNIC                      | 3631590379    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3631590379) |
-
-## Livonia
 
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|

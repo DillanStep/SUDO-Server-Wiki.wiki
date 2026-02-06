@@ -1,7 +1,4 @@
-Welcome to the SUDO-Server-Wiki wiki!
-
 # SUDO Server Wiki
-
 Welcome to the SUDO DayZ Server documentation! This wiki contains comprehensive information about our server configuration, mods, and setup.
 
 ## Quick Links
@@ -22,7 +19,6 @@ We run the following maps:
 - **Hashima Islands** - Unique island setting
 - **Namalsk** - Challenging cold weather survival
 - **Deerisle** - Detailed island map
-- **Livonia/Enoch** - Official DayZ expansion map
 
 ## Contributing
 

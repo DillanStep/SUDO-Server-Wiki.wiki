@@ -1,3 +1,4 @@
+- [Home](Home)
 - [Server Details](Server-Details)
 - [Server Packs](Server-Packs)
 - [Core Mods](Core-Mods)

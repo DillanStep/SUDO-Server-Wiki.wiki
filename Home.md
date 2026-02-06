@@ -9,7 +9,6 @@ Welcome to the SUDO DayZ Server documentation! This wiki contains comprehensive 
 - [Map-Specific Mods](Map-Specific-Mods) - Mods for each map
 - [Mod Pack Details](Mod-Pack-Details) - Detailed breakdown of each server pack
 - [Additional Mods](Additional-Mods) - Gameplay enhancement mods
-- [Removed/Disabled Mods](Removed-Disabled-Mods) - Inactive mods and reasons
 
 ## Server Maps
 

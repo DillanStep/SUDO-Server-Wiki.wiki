@@ -1,4 +1,3 @@
-# SUDO Server Wiki
 Welcome to the SUDO DayZ Server documentation! This wiki contains comprehensive information about our server configuration, mods, and setup.
 
 ## Quick Links

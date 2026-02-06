@@ -1,6 +1,4 @@
-# Map-Specific Mods
-
-## Chernarus
+## Chernarus - EU 1
 
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|
@@ -8,13 +6,13 @@
 | BetterSky                        | 3341023291    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3341023291) |
 | Summer Chernarus                 | 1644467354    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=1644467354) |
 
-## Sakhal
+## Sakhal - EU 2
 
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|
 | Sakhal BetterSky                 | 3364216187    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3364216187) |
 
-## Hashima Islands
+## Hashima Islands - EU 3
 
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|
@@ -28,7 +26,7 @@
 | Horse                            | 3295021220    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3295021220) |
 | Survivor Animations              | 2918418331    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2918418331) |
 
-## Namalsk
+## Namalsk - EU 4
 
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|
@@ -39,7 +37,7 @@
 | Namalsk BetterSky                | 3375665479    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3375665479) |
 | MBM_Polaris500XC                 | 3392453426    | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3392453426) |
 
-## Deerisle
+## Deerisle - EU 5
 
 | Mod Name                         | Workshop ID   | Link                                                                 |
 |----------------------------------|---------------|----------------------------------------------------------------------|

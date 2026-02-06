@@ -28,17 +28,5 @@ Mods may be enabled, disabled, or adjusted while this page is being built.
 
 ---
 
-## For Now
-
-If you’re looking for:
-- **Base building rules**
-- **Vehicle behaviour**
-- **Drug running systems**
-- **Known issues**
-
-Check the relevant map or system pages in the sidebar.
-
----
-
 Acts of DayZ are acts of DayZ.  
 More coming soon.

@@ -34,12 +34,6 @@ Connect to any of our DayZ servers using the information below.
 - **Steam Query Port:** 27020
 - **BattleMetrics:** [View Server](https://www.battlemetrics.com/servers/dayz/32741987)
 
-### EU6 - Livonia/Enoch
-- **IP Address:** `147.135.223.74:2322`
-- **Game Port:** 2322
-- **Steam Query Port:** 27021
-- **BattleMetrics:** [View Server](https://www.battlemetrics.com/servers/dayz/36044872)
-
 ---
 
 ## Quick Reference Table
@@ -51,7 +45,6 @@ Connect to any of our DayZ servers using the information below.
 | EU3 - Hashima       | 147.135.223.74  | 2310      | 27018      | [Link](https://www.battlemetrics.com/servers/dayz/32492995) |
 | EU4 - Namalsk       | 147.135.223.74  | 2314      | 27019      | [Link](https://www.battlemetrics.com/servers/dayz/32478407) |
 | EU5 - Deerisle      | 147.135.223.74  | 2318      | 27020      | [Link](https://www.battlemetrics.com/servers/dayz/32741987) |
-| EU6 - Livonia/Enoch | 147.135.223.74  | 2322      | 27021      | [Link](https://www.battlemetrics.com/servers/dayz/36044872) |
 
 ---
 

@@ -5,3 +5,15 @@
 - DNA Keycard System
 
 <img width="1195" height="435" alt="image" src="https://github.com/user-attachments/assets/536401ba-9049-4288-bae9-660d4a53040c" />
+
+<img width="834" height="318" alt="image" src="https://github.com/user-attachments/assets/cab57001-d274-4c60-a0a4-d0277ad2e60e" />
+
+<img width="761" height="299" alt="image" src="https://github.com/user-attachments/assets/9bb93901-58b4-477f-9fa2-faea017ab716" />
+
+<img width="832" height="307" alt="image" src="https://github.com/user-attachments/assets/99e4c88a-b3c9-472d-91d7-bb0c89f2e4a2" />
+
+<img width="792" height="367" alt="image" src="https://github.com/user-attachments/assets/603a3374-0020-4318-80da-d3622113672f" />
+
+
+
+

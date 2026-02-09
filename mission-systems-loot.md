@@ -1,8 +1,8 @@
 ## Expansion Air Drops
 
-Medical - Stims                         - ExpansionAirdropContainer_Medical
-Basebuilding - BBP supplies             - ExpansionAirdropContainer_Basebuilding
-Explosive Raid Supplies                 - ExpansionAirdropContainer_Military
+ - Medical - Stims                         - ExpansionAirdropContainer_Medical
+ - Basebuilding - BBP supplies             - ExpansionAirdropContainer_Basebuilding
+ - Explosive Raid Supplies                 - ExpansionAirdropContainer_Military
 
 **KOTH Loot Tiers:**
 

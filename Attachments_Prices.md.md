@@ -4,7 +4,7 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_BAYONETS
+### Market Category - BAYONETS
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -16,7 +16,7 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_BUTTSTOCKS
+### Market Category - BUTTSTOCKS
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -41,7 +41,7 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_HANDGUARDS
+### Market Category - HANDGUARDS
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -67,7 +67,7 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_MAGAZINES
+### Market Category - MAGAZINES
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -150,7 +150,7 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_MUZZLES
+### Market Category - MUZZLES
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -204,7 +204,7 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_OPTICS
+### Market Category - OPTICS
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|

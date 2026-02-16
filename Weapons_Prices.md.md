@@ -114,25 +114,6 @@
 
 ---
 
-
-</details>
-
----
-
-<details>
-<summary><h3 style="display: inline;">Market Category - EXCHANGE
-</h3></summary>
-
-
-| Item Classname | Min Buy Price | Max Buy Price | Average Price |
-|----------------|---------------|---------------|---------------|
-| `expansionbanknotehryvnia` | 1 | 1 | 1 |
-| `expansiongoldbar` | 20,000 | 20,000 | 20,000 |
-| `expansionsilverbar` | 10,000 | 10,000 | 10,000 |
-
----
-
-
 </details>
 
 ---

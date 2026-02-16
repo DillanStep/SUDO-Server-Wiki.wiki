@@ -70,6 +70,7 @@ All servers share the following configuration:
 ## Cement Mixer Information
 
 ### About Cement Mixers
+- **Required Items:** Battery and wire to power the mixer
 - **Processing Time:** 252 seconds (~4.2 minutes)
 - **Purpose:** Convert raw materials into concrete for advanced building
 

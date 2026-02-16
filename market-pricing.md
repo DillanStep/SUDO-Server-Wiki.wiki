@@ -6,7 +6,6 @@ Welcome to the trader price list wiki! This section contains detailed pricing in
 
 ## 📋 Available Trader Categories
 
-[Market Pricing](market-pricing)
 - [Vehicles & Transportation](Vehicles_Prices.md)
 - [Vehicle Parts](Vehicle_Parts_Prices.md)
 - [Boats](Boats_Prices.md)

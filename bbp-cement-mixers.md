@@ -57,7 +57,7 @@ All servers share the following configuration:
 ### Tools
 - **Build Tools:** Hammer, Hatchet
 - **Dismantle Tools:** Hatchet, Crowbar
-- **Raid Tools:** None configured (all tiers)
+- **Raid Tools:** None configured (all tiers) - We use explosive on doors to raid. Only doors take damage. 
 
 ---
 

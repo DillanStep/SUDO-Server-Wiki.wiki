@@ -41,16 +41,6 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_EXCHANGE
-
-| Item Classname | Min Buy Price | Max Buy Price | Average Price |
-|----------------|---------------|---------------|---------------|
-| `expansionbanknotehryvnia` | 1 | 1 | 1 |
-| `expansiongoldbar` | 20,000 | 20,000 | 20,000 |
-| `expansionsilverbar` | 10,000 | 10,000 | 10,000 |
-
----
-
 ### #STR_EXPANSION_MARKET_CATEGORY_VEHICLE_PARTS
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |

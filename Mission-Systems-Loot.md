@@ -15,3 +15,22 @@
 - Tier 3 - Drug Seeds + Packaging
 - Tier 2 - Drug Base Chemicals
 - Tier 1 - Drug Equipment
+
+## KNA Strong Rooms: 
+
+Tier:      Color:
+1          Yellow
+2          Green
+3          Blue
+4          Purple
+5          Red
+
+# Tier 1 - Yellow
+
+# Tier 2 - Green
+
+# Tier 3 - Blue
+
+# Tier 4 - Purple
+
+# Tier 5 - Red

@@ -4,7 +4,10 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_AMMO
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_AMMO
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -37,7 +40,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_AMMOBOXES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_AMMOBOXES
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -61,7 +72,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_ASSAULT_RIFLES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_ASSAULT_RIFLES
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -79,7 +98,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_CROSSBOWS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_CROSSBOWS
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -87,7 +114,33 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_KNIFES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_EXCHANGE
+</h3></summary>
+
+
+| Item Classname | Min Buy Price | Max Buy Price | Average Price |
+|----------------|---------------|---------------|---------------|
+| `expansionbanknotehryvnia` | 1 | 1 | 1 |
+| `expansiongoldbar` | 20,000 | 20,000 | 20,000 |
+| `expansionsilverbar` | 10,000 | 10,000 | 10,000 |
+
+---
+
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_KNIFES
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -105,7 +158,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_MEELE_WEAPONS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_MEELE_WEAPONS
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -119,7 +180,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_PISTOLS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_PISTOLS
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -139,7 +208,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_RIFLES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_RIFLES
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -158,7 +235,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_SHOTGUNS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_SHOTGUNS
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -171,7 +256,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_SNIPER_RIFLES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_SNIPER_RIFLES
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -186,7 +279,15 @@
 
 ---
 
-### #STR_EXPANSION_MARKET_CATEGORY_SUBMACHINE_GUNS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_SUBMACHINE_GUNS
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -204,7 +305,15 @@
 
 ---
 
-### Morty Weapons - Assault Rifles
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - Assault Rifles
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -241,7 +350,15 @@
 
 ---
 
-### Morty Weapons - AutoRifles
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - AutoRifles
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -253,7 +370,15 @@
 
 ---
 
-### Morty Weapons - Bolt Action Rifles
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - Bolt Action Rifles
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -270,7 +395,15 @@
 
 ---
 
-### Morty Weapons - DMR
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - DMR
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -282,7 +415,15 @@
 
 ---
 
-### Morty Weapons - Handguns
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - Handguns
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -296,7 +437,15 @@
 
 ---
 
-### Morty Weapons - PDWs
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - PDWs
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -306,7 +455,15 @@
 
 ---
 
-### Morty Weapons - Shotguns
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - Shotguns
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -316,7 +473,15 @@
 
 ---
 
-### Morty Weapons - SMGs
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - SMGs
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -328,7 +493,15 @@
 
 ---
 
-### Morty Weapons - Snipers
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Morty Weapons - Snipers
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -342,7 +515,15 @@
 
 ---
 
-### Mortys - Ammo
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Ammo
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -362,7 +543,15 @@
 
 ---
 
-### Mortys - Ammo Boxes
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Ammo Boxes
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -382,7 +571,15 @@
 
 ---
 
-### Mortys - Attachments
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Attachments
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -398,7 +595,15 @@
 
 ---
 
-### Mortys - Barrels & Frames
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Barrels & Frames
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -411,7 +616,15 @@
 
 ---
 
-### Mortys - Buttstocks
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Buttstocks
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -425,7 +638,15 @@
 
 ---
 
-### Mortys - Magazines
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Magazines
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -482,7 +703,15 @@
 
 ---
 
-### Mortys - Optics
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Optics
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -505,7 +734,15 @@
 
 ---
 
-### Mortys - Supressors
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Mortys - Supressors
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -520,7 +757,15 @@
 
 ---
 
-### Snafu_Ammo
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Ammo
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -543,7 +788,15 @@
 
 ---
 
-### Snafu_Assault
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Assault
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -597,7 +850,15 @@
 
 ---
 
-### Snafu_Bipods
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Bipods
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -612,7 +873,15 @@
 
 ---
 
-### Snafu_Extras
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Extras
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -637,7 +906,15 @@
 
 ---
 
-### Snafu_Grips
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Grips
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -656,7 +933,15 @@
 
 ---
 
-### Snafu_Handguards
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Handguards
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -684,7 +969,15 @@
 
 ---
 
-### Snafu_HMGs
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_HMGs
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -696,7 +989,15 @@
 
 ---
 
-### Snafu_Mags
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Mags
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -798,7 +1099,15 @@
 
 ---
 
-### Snafu_Pistols
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Pistols
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -818,7 +1127,15 @@
 
 ---
 
-### Snafu_Rifle
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Rifle
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -832,7 +1149,15 @@
 
 ---
 
-### Snafu_Scopes
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Scopes
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -891,7 +1216,15 @@
 
 ---
 
-### Snafu_Shotties
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Shotties
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -905,7 +1238,15 @@
 
 ---
 
-### Snafu_Snipers
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Snipers
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -935,7 +1276,15 @@
 
 ---
 
-### Snafu_Stocks
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Stocks
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -958,7 +1307,15 @@
 
 ---
 
-### Snafu_Submachines
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Submachines
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -975,7 +1332,15 @@
 
 ---
 
-### Snafu_Suppressors
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Snafu_Suppressors
+</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -1029,3 +1394,8 @@ Reason: [explanation]
 
 *Prices shown are in server currency. Min/Max represent the dynamic pricing range.*
 *Last Updated: 2026-02-16 02:41:09*
+
+
+</details>
+
+---

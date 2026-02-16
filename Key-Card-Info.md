@@ -44,7 +44,7 @@ Bunker Keys have a chance to spawn on:
 
 <img width="1195" height="435" alt="DNA Keycard System Overview" src="https://github.com/user-attachments/assets/536401ba-9049-4288-bae9-660d4a53040c" />
 
-### Container Access Levels
+### LBMaster Container Access Levels
 
 <img width="834" height="318" alt="Container Access Level 1" src="https://github.com/user-attachments/assets/cab57001-d274-4c60-a0a4-d0277ad2e60e" />
 
@@ -54,6 +54,6 @@ Bunker Keys have a chance to spawn on:
 
 <img width="792" height="367" alt="Loot Distribution Map 1" src="https://github.com/user-attachments/assets/603a3374-0020-4318-80da-d3622113672f" />
 
-### Bunker Keys
+### Hunter Bunker Keys
 
 <img width="784" height="375" alt="Loot Distribution Map 2" src="https://github.com/user-attachments/assets/2dadb8b9-4fcd-4439-b479-ef110c7f4635" />

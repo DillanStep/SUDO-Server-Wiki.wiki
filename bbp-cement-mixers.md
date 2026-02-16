@@ -1,9 +1,5 @@
 # BaseBuildingPlus (BBP) Configuration Guide
 
----
-
-## Overview
-
 BaseBuildingPlus is a comprehensive building mod that enhances the base building experience across all SUDO servers. This guide covers the configuration settings and cement mixer locations for each server.
 
 ---

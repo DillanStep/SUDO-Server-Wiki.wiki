@@ -1,8 +1,21 @@
-3 different key card system in production currently. 
+### 3 different key card system in production currently. 
 
 - LB Masters Loot Containers
 - Hunter Mods Bunker Key
 - DNA Keycard System
+
+## Currentlys Keys spawn on either Zombies or AI Guards. 
+
+DNA Key Cards all have a chance to spawn in AI Guard inventory. 
+
+Chances:
+Red 1%
+Purple 5%
+Blue 10%
+Green 15%
+Yellow 25%
+
+# LBMaster Loot Conatiners: 
 
 <img width="1195" height="435" alt="image" src="https://github.com/user-attachments/assets/536401ba-9049-4288-bae9-660d4a53040c" />
 

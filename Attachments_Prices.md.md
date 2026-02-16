@@ -4,7 +4,9 @@
 
 ---
 
-### Market Category - BAYONETS
+<details>
+<summary><h3 style="display: inline;">Market Category - BAYONETS</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -16,7 +18,14 @@
 
 ---
 
-### Market Category - BUTTSTOCKS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Market Category - BUTTSTOCKS</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -41,7 +50,14 @@
 
 ---
 
-### Market Category - HANDGUARDS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Market Category - HANDGUARDS</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -67,7 +83,14 @@
 
 ---
 
-### Market Category - MAGAZINES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Market Category - MAGAZINES</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -150,7 +173,14 @@
 
 ---
 
-### Market Category - MUZZLES
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Market Category - MUZZLES</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -204,7 +234,14 @@
 
 ---
 
-### Market Category - OPTICS
+
+</details>
+
+---
+
+<details>
+<summary><h3 style="display: inline;">Market Category - OPTICS</h3></summary>
+
 
 | Item Classname | Min Buy Price | Max Buy Price | Average Price |
 |----------------|---------------|---------------|---------------|
@@ -295,3 +332,7 @@ Reason: [explanation]
 
 *Prices shown are in server currency. Min/Max represent the dynamic pricing range.*
 *Last Updated: 2026-02-16 02:41:08*
+
+</details>
+
+---

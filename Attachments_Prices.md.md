@@ -1,4 +1,4 @@
-# #STR_EXPANSION_MARKET_TRADER_ATTACHMENTS - Price List
+# Trader Attachments - Price List
 
 **Trader Icon:** Scrap Metal
 

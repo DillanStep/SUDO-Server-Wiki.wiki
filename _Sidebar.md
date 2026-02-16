@@ -19,7 +19,6 @@ ____________________________________
 - [Vehicle Parts](Vehicle_Parts_Prices.md)
 - [Boats](Boats_Prices.md)
 - [Aircraft](Aircraft_Prices.md)
-- [Planes](Planes_Prices.md)
 - [Gyrocopters](Gyrocopters_Prices.md)
 - [Weapons](Weapons_Prices.md)
 - [Attachments](Attachments_Prices.md)

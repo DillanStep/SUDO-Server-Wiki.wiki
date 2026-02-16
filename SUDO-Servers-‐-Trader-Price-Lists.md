@@ -1,5 +1,3 @@
-# SUDO Servers - Trader Price Lists
-
 Welcome to the trader price list wiki! This section contains detailed pricing information for all traders across the SUDO servers.
 
 ---

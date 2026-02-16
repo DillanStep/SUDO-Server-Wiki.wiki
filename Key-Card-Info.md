@@ -1,5 +1,3 @@
-# Keycard Systems Documentation
-
 ## Overview
 
 There are 3 different keycard systems currently in production:

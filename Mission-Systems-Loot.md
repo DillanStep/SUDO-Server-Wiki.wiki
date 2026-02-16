@@ -16,7 +16,7 @@
 - Tier 2 - Drug Base Chemicals
 - Tier 1 - Drug Equipment
 
-# KNA Strong Rooms: 
+# DNA Strong Rooms: 
 
 Tier:      Color:
 1          Yellow

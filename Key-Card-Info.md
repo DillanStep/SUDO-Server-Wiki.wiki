@@ -9,11 +9,11 @@
 DNA Key Cards all have a chance to spawn in AI Guard inventory. 
 
 Chances:
-Red 1%
-Purple 5%
-Blue 10%
-Green 15%
-Yellow 25%
+- Red 1%
+- Purple 5%
+- Blue 10%
+- Green 15%
+- Yellow 25%
 
 # LBMaster Loot Conatiners: 
 

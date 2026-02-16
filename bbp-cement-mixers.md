@@ -11,7 +11,7 @@ All servers share the following configuration:
 |---------|-------|-------------|
 | **Base Build Anywhere** | ✅ Enabled | Build bases anywhere on the map |
 | **Flag Build Anywhere** | ❌ Disabled | Flags require specific placement |
-| **Tent Build Anywhere** | ❌ Disabled | Tents require specific placement |
+| **Tent Build Anywhere** | ✅ Enabled | Tents require specific placement |
 | **Vanilla Build Anywhere** | ❌ Disabled | Vanilla structures follow standard rules |
 | **Advanced Rotation** | ✅ Enabled | Enhanced rotation controls for building |
 | **Floating Placement** | ✅ Enabled | Allow floating structures |

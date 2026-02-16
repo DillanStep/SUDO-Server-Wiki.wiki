@@ -5,7 +5,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_AMMO
+<summary><h3 style="display: inline;">Market Category - AMMO
 </h3></summary>
 
 
@@ -46,7 +46,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_AMMOBOXES
+<summary><h3 style="display: inline;">Market Category - AMMOBOXES
 </h3></summary>
 
 
@@ -78,7 +78,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_ASSAULT_RIFLES
+<summary><h3 style="display: inline;">Market Category - ASSAULT_RIFLES
 </h3></summary>
 
 
@@ -104,7 +104,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_CROSSBOWS
+<summary><h3 style="display: inline;">Market Category - CROSSBOWS
 </h3></summary>
 
 
@@ -120,7 +120,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_EXCHANGE
+<summary><h3 style="display: inline;">Market Category - EXCHANGE
 </h3></summary>
 
 
@@ -138,7 +138,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_KNIFES
+<summary><h3 style="display: inline;">Market Category - KNIFES
 </h3></summary>
 
 
@@ -164,7 +164,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_MEELE_WEAPONS
+<summary><h3 style="display: inline;">Market Category - MEELE_WEAPONS
 </h3></summary>
 
 
@@ -186,7 +186,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_PISTOLS
+<summary><h3 style="display: inline;">Market Category - PISTOLS
 </h3></summary>
 
 
@@ -214,7 +214,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_RIFLES
+<summary><h3 style="display: inline;">Market Category - RIFLES
 </h3></summary>
 
 
@@ -241,7 +241,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_SHOTGUNS
+<summary><h3 style="display: inline;">Market Category - SHOTGUNS
 </h3></summary>
 
 
@@ -262,7 +262,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_SNIPER_RIFLES
+<summary><h3 style="display: inline;">Market Category - SNIPER_RIFLES
 </h3></summary>
 
 
@@ -285,7 +285,7 @@
 ---
 
 <details>
-<summary><h3 style="display: inline;">#STR_EXPANSION_MARKET_CATEGORY_SUBMACHINE_GUNS
+<summary><h3 style="display: inline;">Market Category - SUBMACHINE_GUNS
 </h3></summary>
 
 

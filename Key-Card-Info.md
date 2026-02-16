@@ -17,6 +17,17 @@ Chances:
 
 # LBMaster Loot Conatiners: 
 
+Police keys have a chance to spawn on police zombies
+Firefighter keys spawn on firefighters
+Pirson keys on prison zombies
+Military keys have a chance to spawn Military zombies
+
+# Hunter Bunker
+
+Bunker Keys have a chance to spawn on priests/church zombie or nbc zombies
+
+
+
 <img width="1195" height="435" alt="image" src="https://github.com/user-attachments/assets/536401ba-9049-4288-bae9-660d4a53040c" />
 
 <img width="834" height="318" alt="image" src="https://github.com/user-attachments/assets/cab57001-d274-4c60-a0a4-d0277ad2e60e" />

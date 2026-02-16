@@ -16,7 +16,7 @@
 - Tier 2 - Drug Base Chemicals
 - Tier 1 - Drug Equipment
 
-## KNA Strong Rooms: 
+# KNA Strong Rooms: 
 
 Tier:      Color:
 1          Yellow
@@ -25,12 +25,12 @@ Tier:      Color:
 4          Purple
 5          Red
 
-# Tier 1 - Yellow
+## Tier 1 - Yellow
 
-# Tier 2 - Green
+## Tier 2 - Green
 
-# Tier 3 - Blue
+## Tier 3 - Blue
 
-# Tier 4 - Purple
+## Tier 4 - Purple
 
-# Tier 5 - Red
+## Tier 5 - Red

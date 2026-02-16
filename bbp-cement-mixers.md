@@ -258,9 +258,10 @@ All servers share the following configuration:
 ### Using Cement Mixers
 1. Gather required materials
 2. Approach the cement mixer
-3. Interact to start the mixing process
-4. Wait 252 seconds (~4.2 minutes) for completion
-5. Collect your concrete materials
+3. Attach the battery and wire to power the mixer
+4. Interact to start the mixing process
+5. Wait 252 seconds (~4.2 minutes) for completion
+6. Collect your concrete materials
 
 ### Building Strategy
 - **Infinite Lifetime** is enabled - your structures won't decay

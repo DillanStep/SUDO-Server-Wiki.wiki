@@ -6,7 +6,7 @@
 
 ## KOTH Loot Tiers:
 
-- Tier 3 - 3D Printer
+- Tier 3 - 3D Printer - Bitcoin Supplies
 - Tier 2 - Moonshine - DNA - Better Batteries
 - Tier 1 - RAG Base Items - Zens Discord Alert
 

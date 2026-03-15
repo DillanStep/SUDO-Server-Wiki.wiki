@@ -6,7 +6,8 @@ The Bunker Event features two distinct bunker locations, each with their own dif
 
 ---
 
-## Bunker Easy
+<details>
+<summary><h2>Bunker Easy</h2></summary>
 
 | Setting | Value |
 |---|---|
@@ -179,9 +180,12 @@ The Bunker Event features two distinct bunker locations, each with their own dif
 | SmallProtectorCase | 1 | 20% | — |
 | AmmoBox | 1 | 20% | — |
 
+</details>
+
 ---
 
-## Bunker Hard
+<details>
+<summary><h2>Bunker Hard</h2></summary>
 
 | Setting | Value |
 |---|---|
@@ -403,6 +407,8 @@ The Bunker Event features two distinct bunker locations, each with their own dif
 | Item | Qty | Chance |
 |---|---|---|
 | **M79** | 1 | **5%** |
+
+</details>
 
 ---
 

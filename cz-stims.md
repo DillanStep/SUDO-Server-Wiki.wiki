@@ -160,23 +160,6 @@ These medical zombies can spawn with CZ Stims in their cargo:
 
 ---
 
-## Quick Reference — Classnames
-
-For server admins and traders:
-
-```
-CZ_Stim_Black
-CZ_Stim_Blue
-CZ_Stim_Brown
-CZ_Stim_Green
-CZ_Stim_Orange
-CZ_Stim_Pink
-CZ_Stim_Purple
-CZ_Stim_Red
-CZ_Stim_Yellow
-CZ_Stim_Case
-```
-
 ### Item Specs
 
 | Property | Stims | Case |
@@ -220,16 +203,19 @@ A: Yes — all 9 stims and the injector case can drop from medical zombies (doct
 
 ---
 
-## Other Mods by Cookup
+## Quick Reference — Classnames
 
-- Can Collection
-- Expanded Suppressors
-- Banned Shirts
-- Medical Stims
-- Suicide Timer
-- Paintball Guns
-- Gas Mask Filter Suppressor
+For server admins and traders:
 
----
-
-> *CZ Stims by Cookup — please do not repack or redistribute. You're welcome to learn from it — just credit where it's due.*
+```
+CZ_Stim_Black
+CZ_Stim_Blue
+CZ_Stim_Brown
+CZ_Stim_Green
+CZ_Stim_Orange
+CZ_Stim_Pink
+CZ_Stim_Purple
+CZ_Stim_Red
+CZ_Stim_Yellow
+CZ_Stim_Case
+```

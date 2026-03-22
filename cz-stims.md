@@ -1,11 +1,3 @@
-# 💉 CZ Stims — Server Wiki
-
-Custom injectable stims added by the **CZ Stims** mod by **Cookup**. Nine fully scripted stimulant injectors with unique combat and survival effects, a tiered crafting system using vanilla meds, and a custom injector case. Built for PvP, PvE, and hardcore survival.
-
-All stims use **custom models** — no reused vanilla assets. Single-use: once injected, the item is consumed.
-
----
-
 ## Mod Info
 
 | | |

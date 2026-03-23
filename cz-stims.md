@@ -2,9 +2,7 @@
 
 | | |
 |---|---|
-| **Author** | Cookup |
-| **Mod Type** | Character, Economy, Environment, Equipment, Props |
-| **File Size** | 18.5 MB |
+| **Author** | Cookup | **File Size** | 18.5 MB |
 | **Workshop** | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=CZstims) |
 | **Discord** | [discord.gg/MGyuavavGN](https://discord.gg/MGyuavavGN) |
 

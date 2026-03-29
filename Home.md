@@ -32,7 +32,6 @@ These pages are automatically generated from our server config files. They alway
 - [Territory Settings](Territory-Settings) - Territory size, member limits, code locks
 - [Vehicle Settings](Vehicle-Settings) - Keys, locks, garage, damage, flip & push
 - [Party & Group System](Party-Group-System) - Party size, markers, HUD features
-- [Leveling System](Leveling-System) - XP gain, ranks, prestige
 - [Personal Storage](Personal-Storage) - Storage levels and slot restrictions
 - [Airdrops](Airdrops) - Airdrop types, containers, AI guards
 - [General Settings](General-Settings) - Nametags, chat, gravecross, auto-run

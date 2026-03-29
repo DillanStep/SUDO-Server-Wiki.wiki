@@ -14,7 +14,6 @@ ____________________________________
 - [Territory Settings](Territory-Settings)
 - [Vehicle Settings](Vehicle-Settings)
 - [Party & Groups](Party-Group-System)
-- [Leveling System](Leveling-System)
 - [Personal Storage](Personal-Storage)
 - [Airdrops](Airdrops)
 - [General Settings](General-Settings)

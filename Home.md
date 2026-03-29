@@ -21,6 +21,24 @@ Welcome to the SUDO DayZ Server documentation! This wiki contains comprehensive 
 
 ---
 
+## Server Settings (Auto-Updated)
+
+These pages are automatically generated from our server config files. They always reflect the current live settings.
+
+- [Server Rules](Server-Rules) - Official rules for all SUDO servers
+- [Server Settings](Server-Settings) - Per-server player counts, time acceleration, view distance
+- [Raiding Guide](Raiding-Guide) - Raid tools, damage multipliers, schedules
+- [Base Building Guide](Base-Building-Guide) - Placement rules, build tools, raid protection
+- [Territory Settings](Territory-Settings) - Territory size, member limits, code locks
+- [Vehicle Settings](Vehicle-Settings) - Keys, locks, garage, damage, flip & push
+- [Party & Group System](Party-Group-System) - Party size, markers, HUD features
+- [Leveling System](Leveling-System) - XP gain, ranks, prestige
+- [Personal Storage](Personal-Storage) - Storage levels and slot restrictions
+- [Airdrops](Airdrops) - Airdrop types, containers, AI guards
+- [General Settings](General-Settings) - Nametags, chat, gravecross, auto-run
+
+---
+
 ## Mod Information
 
 - [Key Card Info](Key-Card-Info)
@@ -30,6 +48,10 @@ Welcome to the SUDO DayZ Server documentation! This wiki contains comprehensive 
 - [3D Printer](3dprinter-Info)
 - [Mission Systems - Loot](mission-systems-loot)
 - [BBP Cement Mixers](bbp-cement-mixers)
+
+## Trader Pricing
+
+- [Market Pricing Overview](market-pricing)
 
 ## Contributing
 

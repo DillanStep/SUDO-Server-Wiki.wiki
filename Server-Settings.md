@@ -92,23 +92,5 @@ Overview of all SUDO servers.
 > PVP + PVE - 6 Group Max - Wiped 11/30/25 - Discord: discord.gg/XB3A7RwVQt
 
 
-## SUDO EU6 Livonia | Airdrop | KOTH | AI | MMG | FOG | DRUGS | DEDI
-
-**Map:** Livonia
-
-| Setting | Value |
-|---------|-------|
-| Max Players | 69 |
-| Time Acceleration | 6x |
-| Night Acceleration | 12x |
-| View Distance | 3500m |
-| Object View Distance | 3500m |
-| Third Person | Enabled |
-| Crosshair | Enabled |
-| Max Ping | 500ms |
-
-> PVP + PVE - 6 Group Max - Wiped 11/30/25 - Discord: discord.gg/XB3A7RwVQt
-
-
 ---
-*Auto-generated from server configs on 2026-03-29 08:14. Do not edit manually — changes will be overwritten.*
+*Auto-generated from server configs on 2026-03-29 08:15. Do not edit manually — changes will be overwritten.*

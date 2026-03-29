@@ -21,4 +21,4 @@
 | Military | 40 | 5 AI | 10 zombies |
 
 ---
-*Auto-generated from server configs on 2026-03-29 08:14. Do not edit manually — changes will be overwritten.*
+*Auto-generated from server configs on 2026-03-29 08:15. Do not edit manually — changes will be overwritten.*

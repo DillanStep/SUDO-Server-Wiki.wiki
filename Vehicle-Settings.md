@@ -55,4 +55,4 @@
 | Push Locked Vehicle | Yes | |
 
 ---
-*Auto-generated from server configs on 2026-03-29 08:10. Do not edit manually — changes will be overwritten.*
+*Auto-generated from server configs on 2026-03-29 08:13. Do not edit manually — changes will be overwritten.*

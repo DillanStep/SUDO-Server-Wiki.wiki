@@ -5,6 +5,7 @@
 - [Map-Specific Mods](Map-Specific-Mods)
 - [Mod Pack Details](Mod-Pack-Details)
 - [Additional Mods](Additional-Mods)
+- [Loot Containers](loot-containers)
 ____________________________________
 **Server Settings**
 - [Server Rules](Server-Rules)
